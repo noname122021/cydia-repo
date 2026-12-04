@@ -382,16 +382,16 @@ Icon: https://noname122021.github.io/cydia-repo/depictions/com.noname122021.perf
 Depiction: https://noname122021.github.io/cydia-repo/depictions/com.noname122021.perfhud/
 
 Package: com.noname122021.videocontrolsplus
-Version: 1.1.0
+Version: 1.1.1
 Architecture: iphoneos-arm
 Maintainer: noname122021
 Installed-Size: 256
 Depends: mobilesubstrate, preferenceloader
-Filename: debs/com.noname122021.videocontrolsplus_1.1.0_iphoneos-arm.deb
-Size: 49322
-MD5sum: 64a0f0814b525089cfc0d01f0c75f10f
-SHA1: e791a55f19783e907bd6fdcf9a870aaf246a3c0f
-SHA256: 657292a37df0fd3b38c6e54c7d7062a166ebcbf4253b78808ecff089a3b1dd3f
+Filename: debs/com.noname122021.videocontrolsplus_1.1.1_iphoneos-arm.deb
+Size: 49702
+MD5sum: 98b356190c5287577759f3a96ce29267
+SHA1: 5b331808a8243b87521d7e5d166b7976f62941a3
+SHA256: 3fe0fdb3b382c530d21710c46298ca11bfe0557857a8e46767d32c5f7efa0744
 Section: Tweaks
 Description: Modern skip and speed controls for iOS 6 video player.
 Author: noname122021
