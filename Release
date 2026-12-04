@@ -7,11 +7,11 @@ Architectures: iphoneos-arm
 Components: main
 Description: iOS 6 Revival Tweaks & Packages by noname122021
 MD5Sum:
- f9ea872c8df2c8bbaed311259b20ba39 16147 Packages
- 7194e94607315ca3ac1fab795786bd61 3539 Packages.bz2
+ c30a70a44ba9112bd510aa4dad0153c9 16147 Packages
+ 24cc717c20dda3184f66a0405deb31e4 3537 Packages.bz2
 SHA1:
- b8f336de50ebd15e694e5a60179522d5e8a4d8a9 16147 Packages
- aa7676c2f38ce5619c462201eb6d6bb97686ea1b 3539 Packages.bz2
+ 02654201b1090f2c3781c7999fc706088a35eff3 16147 Packages
+ 811188d88e63a24acca12ab0a2d8ed1cbdbfc00a 3537 Packages.bz2
 SHA256:
- 18f3437b5048844b2de63cbb0a2c36d9205c00aea4247530cc5ced48e71a3b0c 16147 Packages
- 7aca4933f5d9e0c4049e19673427078b5b09046f378e7acabbefdec88e4e1197 3539 Packages.bz2
+ 25d778e60e30fca415fbbe2f7d3469bceb5c73c57c861e4cdae3556f67aebb3b 16147 Packages
+ 5f600e001c009e3018c18be0b0f00c7ad23380922911a427f4a141cc1a3c206e 3537 Packages.bz2
